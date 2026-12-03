@@ -277,6 +277,7 @@
       "method": "Установка: через проводник телефона (режим разработчика) или через Device Portal с ПК.",
       "fileType": "appx",
       "downloadUrl": "https://github.com/Computershik73/megler-w10m/releases/download/v0.1.0.850/Megler_0.1.0.850_ARM.appx"
+    },
     {
       "id": "wallkickers",
       "name": "Wall Kickers",
@@ -286,6 +287,6 @@
       "method": "Установка: через проводник телефона (режим разработчика) или через Device Portal с ПК.",
       "fileType": "appx",
       "downloadUrl": "https://github.com/wrisknuk/wrisknuk_store/releases/download/UWP_Store/WallKickers.WindowsPhone81_1.0.0.25_ARM.appx"
-    },
+    }
   ]
 }
